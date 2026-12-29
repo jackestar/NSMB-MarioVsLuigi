@@ -1,0 +1,11 @@
+diff a/Assets/Scripts/UI/MainMenu/InRoom/Room/ToggleChangeableRule.cs b/Assets/Scripts/UI/MainMenu/InRoom/Room/ToggleChangeableRule.cs	(rejected hunks)
+@@ -36,6 +36,9 @@ namespace NSMB.UI.MainMenu.Submenus.InRoom {
+             case CommandChangeRules.Rules.TeamsEnabled:
+                 cmd.TeamsEnabled = (bool) value;
+                 break;
++            case CommandChangeRules.Rules.DrawOnTimeUp:
++                cmd.DrawOnTimeUp = (bool) value;
++                break;
+             }
+ 
+             QuantumGame game = QuantumRunner.DefaultGame;

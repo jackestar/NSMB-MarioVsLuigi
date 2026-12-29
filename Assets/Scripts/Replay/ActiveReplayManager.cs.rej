@@ -1,0 +1,9 @@
+diff a/Assets/Scripts/Replay/ActiveReplayManager.cs b/Assets/Scripts/Replay/ActiveReplayManager.cs	(rejected hunks)
+@@ -170,6 +170,7 @@ namespace NSMB.Replay {
+                         TimerMinutes = rules.TimerMinutes,
+                         CustomPowerupsEnabled = rules.CustomPowerupsEnabled,
+                         TeamsEnabled = rules.TeamsEnabled,
++                        DrawOnTimeUp = rules.DrawOnTimeUp,
+                         StarFountain = rules.StarFountain,
+                         CoinDeathPenalty = rules.CoinDeathPenalty,
+                         TeamAttack = rules.TeamAttack,

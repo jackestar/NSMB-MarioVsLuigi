@@ -1,0 +1,14 @@
+diff a/Assets/QuantumUser/Simulation/NSMB/Room/CommandChangeCoinItemAdjustment.cs b/Assets/QuantumUser/Simulation/NSMB/Room/CommandChangeCoinItemAdjustment.cs	(rejected hunks)
+@@ -3,6 +3,12 @@ using Photon.Deterministic;
+ namespace Quantum {
+     public unsafe class CommandChangeCoinItemAdjustment : DeterministicCommand, ILobbyCommand {
+ 
++        // A custom weight <= FP.UseableMin disables the item. ResetWeight is a distinct sentinel
++        // used to remove a custom weight and restore the default weight behavior without changing
++        // the command protocol.
++        public static FP DisabledWeight => FP.UseableMin;
++        public static FP ResetWeight => FP.UseableMin - FP._1;
++
+         public AssetRef<CoinItemAsset> CoinItem;
+         public FP CustomWeight;
+ 
